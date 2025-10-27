@@ -1,0 +1,15 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "<img width=\"100\" src=\"./frontend/images/favicon.png\" style=\"position: absolute; right: 0;\">",
+  "dependencies": {
+    "chart.js": "^4.5.1"
+  }
+}
