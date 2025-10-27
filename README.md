@@ -1,4 +1,4 @@
-<img width="100" src="./frontend/images/favicon.png" style="position: absolute; right: 0;">
+<img width="100" src="./images/favicon.png" style="position: absolute; right: 0;">
 
 # AEGIS 
 
